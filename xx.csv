@@ -1,0 +1,13 @@
+month,revenue,deals,region,product,units,growth,win_rate
+Jan,142000,38,North,Enterprise Suite,12,24.1,71.2
+Jan,68000,18,South,Pro Analytics,31,18.6,65.4
+Feb,168000,44,East,Enterprise Suite,14,24.1,70.1
+Feb,72000,21,West,Starter Pack,89,9.2,63.8
+Mar,195000,51,North,Data Connector API,22,31.4,72.5
+Mar,84000,24,South,Enterprise Suite,10,24.1,69.3
+Apr,178000,47,East,Pro Analytics,41,18.6,68.7
+Apr,91000,28,West,Custom Reports,15,14.8,67.1
+May,221000,58,North,Enterprise Suite,16,24.1,71.8
+May,103000,31,South,Starter Pack,94,9.2,64.2
+Jun,259000,67,East,Pro Analytics,48,18.6,70.9
+Jun,112000,34,West,Enterprise Suite,13,24.1,68.4
